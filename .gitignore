@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+venv/
+.venv/
+
+# Django 本地配置与媒体上传
+.env
+/media/
+course_resources/
+
+# 训练数据与中间产物（最终权重 best.pt/last.pt 单独保留在 runs/ 中）
+11蔬菜数据集/
+fruits.v3i.yolov8/
+ultralytics-main/
+*.pt
+!runs/**/weights/best.pt
+!runs/**/weights/last.pt
+runs/**/epoch*.pt
+runs/**/*.png
+runs/**/*.jpg
+runs/**/*.csv
+runs/**/args.yaml
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.claude/
+.DS_Store

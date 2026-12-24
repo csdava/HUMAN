@@ -1,0 +1,8 @@
+# 后端 Web 框架
+Django>=4.2
+
+# 健康周报 PDF 生成
+reportlab>=4.0
+
+# YOLO 膳食识别（蔬菜/水果模型推理，会自动安装 torch / Pillow / numpy 等依赖）
+ultralytics>=8.0
